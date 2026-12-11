@@ -1,0 +1,9 @@
+name: TMailProbe
+version: 1.0.0
+main: net.tmail.probe.ApiProbePlugin
+api-version: '26.3'
+depend: [TMail]
+commands:
+  tmailprobe:
+    description: Run the TMail API probe
+    usage: /tmailprobe [run|events]

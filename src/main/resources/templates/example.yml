@@ -1,0 +1,9 @@
+sender: '服务器'
+title: '示例邮件'
+icon: PAPER
+body: '这是一封示例邮件。'
+expire-days: 7
+variables:
+  name:
+    default: '玩家'
+attachments: []

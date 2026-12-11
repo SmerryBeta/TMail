@@ -1,0 +1,96 @@
+allow-self-send: false
+send-cooldown-seconds: 3
+title-max-length: 32
+body-max-length: 1024
+body-max-pages: 10
+attachment-slots: 7
+page-size: 28
+mailbox-capacity: 200
+draft-hours: 24
+attachment-expire-days: 7
+default-title: '未命名邮件'
+server-signature: '服务器'
+signature-presets:
+  - '服务器'
+  - 'ToiletMC 管理组'
+  - '活动通知'
+broadcast-blacklist: []
+test-seed: false
+
+attachment-blacklist:
+  materials: []
+  display-name: []
+  lore: []
+
+icons:
+  default: BOOK
+  letter: PAPER
+  gift: CHEST
+  notice: BELL
+
+sounds:
+  open:
+    enabled: true
+    sound: UI_BUTTON_CLICK
+    volume: 0.7
+    pitch: 1.2
+  click:
+    enabled: true
+    sound: UI_BUTTON_CLICK
+    volume: 0.6
+    pitch: 1.0
+  page:
+    enabled: true
+    sound: ITEM_BOOK_PAGE_TURN
+    volume: 0.8
+    pitch: 1.0
+  select:
+    enabled: true
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 0.6
+    pitch: 1.4
+  search:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_HAT
+    volume: 0.7
+    pitch: 1.2
+  send-success:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 0.5
+    pitch: 1.6
+  send-fail:
+    enabled: true
+    sound: ENTITY_VILLAGER_NO
+    volume: 0.8
+    pitch: 1.0
+  notify:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_PLING
+    volume: 0.8
+    pitch: 1.4
+  open-mail:
+    enabled: true
+    sound: ITEM_BOOK_PAGE_TURN
+    volume: 0.8
+    pitch: 0.9
+  claim:
+    enabled: true
+    sound: ENTITY_ITEM_PICKUP
+    volume: 0.8
+    pitch: 1.1
+  delete:
+    enabled: true
+    sound: BLOCK_WOOL_BREAK
+    volume: 0.7
+    pitch: 1.0
+  reply:
+    enabled: true
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 0.6
+    pitch: 1.1
+  error:
+    enabled: true
+    sound: ENTITY_VILLAGER_NO
+    volume: 0.8
+    pitch: 0.8

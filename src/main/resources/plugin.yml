@@ -1,0 +1,103 @@
+name: TMail
+version: '${version}'
+main: net.tmail.TMailPlugin
+api-version: '26.3'
+authors: [SmerryBeta]
+description: Mailbox plugin for Paper
+
+commands:
+  tmail:
+    description: TMail mailbox command
+    aliases: [mail]
+    usage: /tmail help
+
+permissions:
+  tmail.user:
+    description: Default player mailbox permissions
+    default: true
+    children:
+      tmail.use: true
+      tmail.draft: true
+      tmail.inbox: true
+      tmail.sent: true
+      tmail.read: true
+      tmail.send: true
+      tmail.send.offline: true
+      tmail.attach: true
+      tmail.claim: true
+      tmail.delete: true
+      tmail.reply: true
+      tmail.search: true
+      tmail.unread: true
+      tmail.notice: true
+      tmail.help: true
+  tmail.use:
+    default: true
+  tmail.draft:
+    default: true
+  tmail.inbox:
+    default: true
+  tmail.sent:
+    default: true
+  tmail.read:
+    default: true
+  tmail.send:
+    default: true
+  tmail.send.offline:
+    default: true
+  tmail.attach:
+    default: true
+  tmail.claim:
+    default: true
+  tmail.delete:
+    default: true
+  tmail.reply:
+    default: true
+  tmail.search:
+    default: true
+  tmail.unread:
+    default: true
+  tmail.notice:
+    default: true
+  tmail.help:
+    default: true
+  tmail.admin:
+    description: Mailbox administrator permissions
+    default: op
+    children:
+      tmail.admin.send: true
+      tmail.admin.sendall: true
+      tmail.admin.signature: true
+      tmail.admin.attach: true
+      tmail.admin.inspect: true
+      tmail.admin.template: true
+      tmail.admin.schedule: true
+      tmail.admin.check: true
+      tmail.admin.reload: true
+      tmail.admin.bypass.cooldown: true
+      tmail.admin.bypass.limit: true
+      tmail.admin.bypass.outdate: true
+  tmail.admin.send:
+    default: op
+  tmail.admin.sendall:
+    default: op
+  tmail.admin.signature:
+    default: op
+  tmail.admin.attach:
+    default: op
+  tmail.admin.inspect:
+    default: op
+  tmail.admin.template:
+    default: op
+  tmail.admin.schedule:
+    default: op
+  tmail.admin.check:
+    default: op
+  tmail.admin.reload:
+    default: op
+  tmail.admin.bypass.cooldown:
+    default: op
+  tmail.admin.bypass.limit:
+    default: op
+  tmail.admin.bypass.outdate:
+    default: op
