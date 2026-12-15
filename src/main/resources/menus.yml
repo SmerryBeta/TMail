@@ -1,25 +1,18 @@
-main:
-  title: '&0邮箱'
-  size: 27
-  slots:
-    inbox: 10
-    sent: 12
-    draft: 14
-    compose: 16
-    search: 20
-    broadcast: 24
 inbox:
   title-all: '&0收件箱 全部 (%page%/%max_page% 页)'
   title-unread: '&0收件箱 未读 (%page%/%max_page% 页)'
+  title-read: '&0收件箱 已读 (%page%/%max_page% 页)'
   title-all-other: '&0%target% 的收件箱 全部 (%page%/%max_page% 页)'
   title-unread-other: '&0%target% 的收件箱 未读 (%page%/%max_page% 页)'
+  title-read-other: '&0%target% 的收件箱 已读 (%page%/%max_page% 页)'
   size: 54
   slots:
-    all: 0
-    unread: 9
-    sent: 18
-    previous: 36
-    next: 45
+    filter: 45
+    previous: 46
+    inbox: 47
+    sent: 48
+    draft: 49
+    next: 52
     claim-all: 53
     mails: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
 sent:
@@ -28,23 +21,24 @@ sent:
   title-server: '&0系统发件箱 (%page%/%max_page% 页)'
   size: 54
   slots:
-    all: 0
-    unread: 9
-    sent: 18
-    previous: 36
-    next: 45
+    filter: 45
+    previous: 46
+    inbox: 47
+    sent: 48
+    draft: 49
+    next: 52
+    claim-all: 53
     mails: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
 draft:
   title: '&0草稿 %title%'
   size: 45
   slots:
     receiver: 10
-    icon: 11
-    title: 12
-    body: 13
-    advanced: 14
-    reset: 15
-    send: 16
+    title: 11
+    body: 12
+    advanced: 13
+    reset: 14
+    send: 15
     attachments: [28, 29, 30, 31, 32, 33, 34]
 advance:
   title: '&0草稿 高级设置'
@@ -53,7 +47,6 @@ advance:
     signature: 10
     broadcast: 11
     schedule: 12
-    expiry: 13
     back: 16
 attachments:
   title: '&0附件预览'
@@ -61,20 +54,14 @@ attachments:
   slots:
     items: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25]
     back: 34
-icons:
-  title: '&0选择图标'
-  size: 27
 recipients:
   title: '&0选择收件人 (%page%/%max_page% 页)'
   size: 54
   slots:
     previous: 45
     next: 53
-    search: 49
-    back: 48
+    back: 49
     heads: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
-search:
-  title: '&0搜索玩家'
 signatures:
   title: '&0选择署名'
   size: 27
@@ -85,9 +72,14 @@ detail:
     body: 11
     claim: 13
     preview: 15
-    reply: 21
     delete: 23
     back: 26
+confirm-drop:
+  title: '&0确认掉落领取'
+  size: 27
+  slots:
+    confirm: 11
+    cancel: 15
 preview-players:
   title: '&0收件人预览 (%page%/%max_page% 页)'
   size: 54
@@ -98,61 +90,49 @@ filler:
   material: BLACK_STAINED_GLASS_PANE
   name: '&0'
 items:
-  inbox:
-    material: CHEST
-    name: '&e收件箱'
-    lore:
-      - '&7查看收到的邮件'
-  sent:
-    material: CHEST
-    name: '&e已发送'
-    lore:
-      - '&7查看已经发出的邮件'
-  draft:
-    material: BOOK
-    name: '&e草稿'
-    lore:
-      - '&7继续编辑未发送的邮件'
-  compose:
-    material: WRITABLE_BOOK
-    name: '&e写邮件'
-    lore:
-      - '&7打开草稿并编写邮件'
-  search:
-    material: COMPASS
-    name: '&e搜索'
-    lore:
-      - '&7按名称搜索收件人'
-  broadcast:
-    material: BELL
-    name: '&e全服发放'
-    lore:
-      - '&7编辑草稿后向多名玩家发送'
-  all:
-    material: ITEM_FRAME
-    name: '&e&l收件箱 全部邮件'
+  filter-all:
+    material: HOPPER
+    name: '&e&l筛选: 全部'
     lore:
       - ''
-      - '&7查看收件箱的全部邮件'
+      - '&7当前显示全部邮件'
       - ''
-      - '&a左键 &7查看该分类'
-  unread:
-    material: PAINTING
-    name: '&e&l收件箱 未读邮件'
+      - '&a左键 &7切换到未读'
+  filter-unread:
+    material: HOPPER
+    name: '&e&l筛选: 未读'
     lore:
       - ''
-      - '&7查看尚未打开的邮件'
+      - '&7当前只显示未读邮件'
       - ''
-      - '&a左键 &7查看该分类'
+      - '&a左键 &7切换到已读'
       - '&b右键 &7全部标为已读'
-  outbox:
+  filter-read:
+    material: HOPPER
+    name: '&e&l筛选: 已读'
+    lore:
+      - ''
+      - '&7当前只显示已读邮件'
+      - ''
+      - '&a左键 &7切换到全部'
+  tab-inbox:
     material: CHEST
+    name: '&a&l收件箱'
+    lore:
+      - ''
+      - '&7查看收到的邮件'
+  tab-sent:
+    material: ENDER_CHEST
     name: '&e&l发件箱'
     lore:
       - ''
       - '&7查看已发出的邮件'
+  tab-draft:
+    material: WRITABLE_BOOK
+    name: '&e&l草稿'
+    lore:
       - ''
-      - '&a左键 &7查看该分类'
+      - '&7继续编辑未发送的邮件'
   previous:
     material: PAPER
     name: '&e&l上一页'
@@ -175,16 +155,6 @@ items:
       - '&7该邮件的接收者'
       - ''
       - '&7当前: &e%receiver%'
-      - ''
-      - '&a左键 &7编辑'
-  icon:
-    material: BOOK
-    name: '&e&l图标'
-    lore:
-      - ''
-      - '&7这封邮件的显示图标'
-      - ''
-      - '&7当前: &e%icon%'
       - ''
       - '&a左键 &7编辑'
   title:
@@ -213,7 +183,7 @@ items:
     name: '&e&l高级设置'
     lore:
       - ''
-      - '&7署名、群发、定时和附件期限'
+      - '&7署名、群发和定时发送'
       - ''
       - '&a左键 &7进入高级设置'
   reset:
@@ -278,18 +248,6 @@ items:
       - '&7设置发送时间后加入队列'
       - ''
       - '&a左键 &7设置定时发送'
-  expiry:
-    material: COMPASS
-    name: '&e&l附件过期时间'
-    lore:
-      - ''
-      - '&7设定发出后允许领取附件的天数'
-      - ''
-      - '&7当前: &e%outdate%'
-      - ''
-      - '&a左键 &7设置天数'
-      - '&b右键 &7恢复默认'
-      - '&eShift+左键 &7设为不过期'
   back:
     material: RED_DYE
     name: '&e&l返回'
@@ -302,20 +260,26 @@ items:
   preview:
     material: BUNDLE
     name: '&e附件预览'
-  reply:
-    material: WRITABLE_BOOK
-    name: '&e回复'
   delete:
     material: LAVA_BUCKET
     name: '&c删除'
   open-body:
     material: WRITTEN_BOOK
     name: '&e查看正文'
-  search-button:
-    material: ANVIL
-    name: '&e搜索玩家'
+  confirm-drop:
+    material: LIME_DYE
+    name: '&a&l确认掉落领取'
     lore:
-      - '&7在铁砧中输入名称'
+      - ''
+      - '&7放不下的附件会掉落在地上'
+      - ''
+      - '&a左键 &7确认领取'
+  cancel-drop:
+    material: GRAY_DYE
+    name: '&c&l取消'
+    lore:
+      - ''
+      - '&a左键 &7返回'
   custom-signature:
     material: WRITABLE_BOOK
     name: '&e自定义署名'

@@ -5,9 +5,8 @@ body-max-length: 1024
 body-max-pages: 10
 attachment-slots: 7
 page-size: 28
-mailbox-capacity: 200
-draft-hours: 24
-attachment-expire-days: 7
+mailbox-capacity-items: 200
+mailbox-capacity-plus: 500
 default-title: '未命名邮件'
 server-signature: '服务器'
 signature-presets:
@@ -16,17 +15,6 @@ signature-presets:
   - '活动通知'
 broadcast-blacklist: []
 test-seed: false
-
-attachment-blacklist:
-  materials: []
-  display-name: []
-  lore: []
-
-icons:
-  default: BOOK
-  letter: PAPER
-  gift: CHEST
-  notice: BELL
 
 sounds:
   open:
@@ -49,11 +37,6 @@ sounds:
     sound: ENTITY_EXPERIENCE_ORB_PICKUP
     volume: 0.6
     pitch: 1.4
-  search:
-    enabled: true
-    sound: BLOCK_NOTE_BLOCK_HAT
-    volume: 0.7
-    pitch: 1.2
   send-success:
     enabled: true
     sound: ENTITY_PLAYER_LEVELUP
@@ -84,11 +67,6 @@ sounds:
     sound: BLOCK_WOOL_BREAK
     volume: 0.7
     pitch: 1.0
-  reply:
-    enabled: true
-    sound: ENTITY_EXPERIENCE_ORB_PICKUP
-    volume: 0.6
-    pitch: 1.1
   error:
     enabled: true
     sound: ENTITY_VILLAGER_NO

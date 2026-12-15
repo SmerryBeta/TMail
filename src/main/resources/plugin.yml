@@ -1,6 +1,6 @@
 name: TMail
 version: '${version}'
-main: net.tmail.TMailPlugin
+main: net.toiletmc.tmail.TMailPlugin
 api-version: '26.3'
 authors: [SmerryBeta]
 description: Mailbox plugin for Paper
@@ -26,8 +26,6 @@ permissions:
       tmail.attach: true
       tmail.claim: true
       tmail.delete: true
-      tmail.reply: true
-      tmail.search: true
       tmail.unread: true
       tmail.notice: true
       tmail.help: true
@@ -51,16 +49,15 @@ permissions:
     default: true
   tmail.delete:
     default: true
-  tmail.reply:
-    default: true
-  tmail.search:
-    default: true
   tmail.unread:
     default: true
   tmail.notice:
     default: true
   tmail.help:
     default: true
+  tmail.plus:
+    description: Higher mailbox attachment capacity (T+)
+    default: false
   tmail.admin:
     description: Mailbox administrator permissions
     default: op
@@ -76,7 +73,6 @@ permissions:
       tmail.admin.reload: true
       tmail.admin.bypass.cooldown: true
       tmail.admin.bypass.limit: true
-      tmail.admin.bypass.outdate: true
   tmail.admin.send:
     default: op
   tmail.admin.sendall:
@@ -98,6 +94,4 @@ permissions:
   tmail.admin.bypass.cooldown:
     default: op
   tmail.admin.bypass.limit:
-    default: op
-  tmail.admin.bypass.outdate:
     default: op
